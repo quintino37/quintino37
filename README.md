@@ -12,6 +12,7 @@
   <a href="https://mybestia.com"><img src="https://img.shields.io/badge/WEB-mybestia.com-d4ff2a?style=for-the-badge&logoColor=1b1d16&labelColor=1b1d16" alt="Web" /></a>
   <a href="https://youtube.com/@fjqg"><img src="https://img.shields.io/badge/YouTube-MyBestia_24%2F7-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://youtube.com/@mybestiakids"><img src="https://img.shields.io/badge/YouTube_Kids-Lobi_%26_Pandilla-FF0066?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Kids" /></a>
+  <a href="https://discord.gg/c9M4AFRAB"><img src="https://img.shields.io/badge/Discord-Comunidad_MyBestia-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://ko-fi.com/mybestia"><img src="https://img.shields.io/badge/Ko--fi-Apoya_el_Lab-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
 </p>
 
@@ -41,6 +42,7 @@ En **MyBestia** separamos claramente la **experimentación de laboratorio** del 
 | 🌐 Web & Demos IA | [mybestia.com](https://mybestia.com) |
 | 📺 YouTube Principal | [youtube.com/@fjqg](https://youtube.com/@fjqg) |
 | 🧸 YouTube Kids 3D | [youtube.com/@mybestiakids](https://youtube.com/@mybestiakids) |
+| 💬 Discord Comunidad | [discord.gg/c9M4AFRAB](https://discord.gg/c9M4AFRAB) |
 | ☕ Ko-fi (Apoyo y extras) | [ko-fi.com/mybestia](https://ko-fi.com/mybestia) |
 | 𝕏 X / Twitter | [x.com/quintinojiaia](https://x.com/quintinojiaia) |
 | 🦋 Bluesky | [mybestia.bsky.social](https://bsky.app/profile/mybestia.bsky.social) |
